@@ -214,7 +214,7 @@ server.registerTool(
       "Read Google Trends for search terms: a summary per term (average, latest, and peak interest, recent change, top region, top and rising queries) plus flat rows for interest over time, by region, metro, or city, and related queries. Values are relative 0 to 100, not search counts. Compare up to 5 terms on one scale. No Google account or key.",
     annotations: {
       title: "Get Google Trends data",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
