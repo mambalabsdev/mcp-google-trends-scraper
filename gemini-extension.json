@@ -1,0 +1,25 @@
+{
+  "name": "mcp-google-trends-scraper",
+  "version": "1.0.3",
+  "description": "MCP server for Google Trends Scraper. Interest over time, regions, metros, and related queries per search term, with up to 5 terms compared. No Google login or key. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-google-trends-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-google-trends-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
