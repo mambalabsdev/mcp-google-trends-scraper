@@ -1,7 +1,7 @@
 {
   "name": "mamba-google-trends-scraper",
   "displayName": "Google Trends Scraper",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Google Trends Scraper. Interest over time, regions, metros, and related queries per search term, with up to 5 terms compared. No Google login or key. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-google-trends-scraper@1.0.3"
+        "@mambalabsdev/mcp-google-trends-scraper@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
